@@ -1,0 +1,7 @@
+{
+  "name": "model-router",
+  "owner": { "name": "TmRxJD" },
+  "plugins": [
+    { "name": "model-router", "source": "./plugins/model-router", "description": "digest and ask tools: a cheaper model with a fresh context does bulk reading or mechanical text work." }
+  ]
+}

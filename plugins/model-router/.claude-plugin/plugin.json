@@ -1,0 +1,1 @@
+{ "name": "model-router", "version": "0.2.0", "description": "digest and ask tools: a cheaper model (own fresh context, no shared history) does bulk reading or mechanical text work and returns only a short answer. model=auto lets local Kev pick haiku vs sonnet, with a size-based fallback." }
